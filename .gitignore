@@ -1,18 +1,84 @@
-# This .gitignore is appropriate for repositories deployed to GitHub Pages and using
-# a Gemfile as specified at https://github.com/github/pages-gem#conventional
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PES / eFootball Accounts</title>
 
-# Basic Jekyll gitignores (synchronize to Jekyll.gitignore)
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
+<style>
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
 
-# Additional Ruby/bundler ignore for when you run: bundle install
-/vendor
+header{
+background:#1e293b;
+padding:20px;
+font-size:28px;
+}
 
-# Specific ignore for GitHub Pages
-# GitHub Pages will always use its own deployed version of pages-gem 
-# This means GitHub Pages will NOT use your Gemfile.lock and therefore it is
-# counterproductive to check this file into the repository.
-# Details at https://github.com/github/pages-gem/issues/768
-Gemfile.lock
+.container{
+margin-top:40px;
+}
+
+button{
+background:#22c55e;
+border:none;
+padding:15px 30px;
+font-size:18px;
+color:white;
+cursor:pointer;
+border-radius:8px;
+}
+
+.account{
+background:#1e293b;
+margin:20px auto;
+padding:15px;
+width:300px;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+Free PES / eFootball Accounts
+</header>
+
+<div class="container">
+
+<h2>Get Free Account</h2>
+
+<button onclick="showAccount()">Generate Account</button>
+
+<div id="result"></div>
+
+<h2>Available Accounts</h2>
+
+<div class="account">
+Email: pesplayer1@gmail.com <br>
+Password: ********
+</div>
+
+<div class="account">
+Email: pesplayer2@gmail.com <br>
+Password: ********
+</div>
+
+</div>
+
+<script>
+
+function showAccount(){
+document.getElementById("result").innerHTML =
+"<p>Your account will appear here!</p>";
+}
+
+</script>
+
+</body>
+</html>
